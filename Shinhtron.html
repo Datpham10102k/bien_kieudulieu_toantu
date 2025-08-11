@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Diện tích hình tròn</title>
+</head>
+<body>
+<h1>Diện tích hình tròn</h1>
+<p>Nhập bán kính hình tròn</p>
+<input type="number" id="bankinh">
+<button onclick="dientich()">Tính diện tích</button>
+<p id="ketqua">Diện tích hình tròn là</p>
+<script>
+    function dientich(){
+        let bankinh = parseFloat(document.getElementById('bankinh').value) ;
+        let ketqua = 3.14*(bankinh*bankinh);
+        document.getElementById('ketqua').innerText = ketqua;
+    }
+</script>
+</body>
+</html>

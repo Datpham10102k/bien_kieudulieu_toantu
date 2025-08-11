@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính chu vi hình tròn</title>
+</head>
+<body>
+<h1>Tính chu vi hình tròn</h1>
+<p>Nhập bán kính hình tròn:</p>
+<input type="number" id="bankinh">
+<button onclick="chuvi()">Tính chu vi</button>
+<p id="ketqua">Chu vi hình tròn là:</p>
+<script>
+    function chuvi(){
+        let bankinh=parseFloat(document.getElementById('bankinh').value) ;
+        let ketqua = 2*3.14*bankinh;
+        document.getElementById('ketqua').innerText=ketqua;
+    }
+</script>
+</body>
+</html>
