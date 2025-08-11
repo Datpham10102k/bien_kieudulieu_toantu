@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Điểm trung bình</title>
+</head>
+<body>
+<h1>Phạm Thành Đạt</h1>
+<table>
+    <tr>
+        <th>Điểm Vật lý</th>
+        <th>Điểm Hóa học</th>
+        <th>Điểm Sinh học</th>
+    </tr>
+    <tr>
+        <td><input type="number" id="ly"></td>
+        <td><input type="number" id="hoa"></td>
+        <td><input type="number" id="sinh"></td>
+    </tr>
+    <td><button onclick="diemtb()">TÍNH ĐIỂM</button></td>
+</table>
+<p>Điểm tổng:</p><p id="tongdiem"></p>
+<p>Điểm trung bình</p><p id="diemtb"></p>
+<script>
+    function diemtb() {
+let ly = parseFloat(document.getElementById("ly").value) ;
+let hoa = parseFloat(document.getElementById("hoa").value);
+let sinh = parseFloat(document.getElementById("sinh").value) ;
+let tongdiem = (ly + hoa + sinh)
+let diemtb = tongdiem/3
+        document.getElementById("tongdiem").innerText = tongdiem;
+        document.getElementById("diemtb").innerText = diemtb;
+    }
+</script>
+</body>
+</html>
